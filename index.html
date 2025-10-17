@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Informe: Fundamentos de la Inteligencia Artificial</title>
     <style>
+        /* --- ESTILOS GENERALES --- */
         body {
             font-family: 'Times New Roman', Times, serif;
             line-height: 1.6;
@@ -16,9 +17,18 @@
             max-width: 800px;
             margin: auto;
             background: #fff;
-            padding: 20px;
+            padding: 20px 40px; /* Más padding horizontal */
             border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra sutil */
         }
+        p {
+            text-align: justify;
+        }
+        ul {
+            padding-left: 40px;
+        }
+        
+        /* --- ESTILOS DE ENCABEZADO --- */
         .header {
             text-align: center;
             border-bottom: 2px solid #333;
@@ -33,87 +43,180 @@
             font-size: 20px;
             border-bottom: 1px solid #ccc;
             padding-bottom: 5px;
-            margin-top: 30px;
+            margin-top: 40px; /* Más espacio entre secciones */
         }
         h3 {
             font-size: 18px;
             font-style: italic;
             margin-top: 25px;
         }
-        p {
-            text-align: justify;
+
+        /* --- ESTILOS DEL ÍNDICE DINÁMICO --- */
+        .toc {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 10px 20px;
+            margin-bottom: 30px;
         }
-        ul {
-            padding-left: 40px;
+        .toc h3 {
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+            font-style: normal; /* Quitamos la cursiva para el título del índice */
+            margin-top: 5px;
         }
+        .toc ul {
+            list-style-type: none; /* Quitamos las viñetas */
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc li a {
+            text-decoration: none; /* Quitamos el subrayado */
+            color: #0056b3; /* Un azul más profesional */
+            font-weight: bold;
+        }
+        .toc li a:hover {
+            text-decoration: underline; /* Subrayado solo al pasar el mouse */
+            color: #000;
+        }
+
+        /* --- ESTILOS DE BIBLIOGRAFÍA Y ENLACES --- */
+        .fuentes ul {
+            list-style-type: disc;
+        }
+        .fuentes a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .fuentes a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- ESTILOS DEL PIE DE PÁGINA --- */
         .footer {
             text-align: center;
             margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
             font-size: 14px;
             color: #777;
         }
+        .footer a {
+            color: #555;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+            color: #000;
+        }
     </style>
 </head>
-<body>
-
-    <div class="container">
+<body id="top"> <div class="container">
+        
         <div class="header">
-           
-            
-            <p><strong>Nombre:</strong> Barbara Chacin</p>
-            <p><strong>Cédula:</strong> 31692183</p>
-            <p><strong>Asignatura:</strong> Inteligencia Artificial</p>
+            <h1>Informe Académico</h1>
+            <p><strong>Nombre:</strong> [Escribe tu nombre completo aquí]</p>
+            <p><strong>Cédula:</strong> [Escribe tu cédula aquí]</p>
+            <p><strong>Asignatura:</strong> Introducción a la Computación</p>
             <p><strong>Fecha:</strong> 17 de Octubre de 2025</p>
         </div>
 
-        <h2>Fundamentos de la Inteligencia Artificial (IA)</h2>
-
+        <div class="toc">
+            <h3>Índice de Contenido</h3>
+            <ul>
+                <li><a href="#intro">Introducción a la Inteligencia Artificial</a></li>
+                <li><a href="#pilares">1. Los Pilares de la IA: Razonamiento y Aprendizaje</a></li>
+                <li><a href="#clasificacion">2. Clasificación de la Inteligencia Artificial</a>
+                    <ul>
+                        <li><a href="#ani">2.1. IA Débil (ANI)</a></li>
+                        <li><a href="#agi">2.2. IA Fuerte (AGI)</a></li>
+                        <li><a href="#asi">2.3. Superinteligencia Artificial (ASI)</a></li>
+                    </ul>
+                </li>
+                <li><a href="#ramas">3. Ramas Fundamentales de la IA Moderna</a>
+                    <ul>
+                        <li><a href="#ml">3.1. Aprendizaje Automático (Machine Learning)</a></li>
+                        <li><a href="#dl">3.2. Aprendizaje Profundo (Deep Learning)</a></li>
+                        <li><a href="#nlp">3.3. Procesamiento del Lenguaje Natural (PLN)</a></li>
+                        <li><a href="#cv">3.4. Visión por Computadora (Computer Vision)</a></li>
+                    </ul>
+                </li>
+                <li><a href="#fuentes">4. Fuentes y Bibliografía</a></li>
+            </ul>
+        </div>
+        <h2 id="intro">Introducción a la Inteligencia Artificial (IA)</h2>
         <p>
-            La <strong>Inteligencia Artificial (IA)</strong> es un campo interdisciplinario de la informática centrado en la creación de sistemas que puedan realizar tareas que, tradicionalmente, han requerido inteligencia humana. El objetivo fundamental no es simplemente replicar la cognición humana, sino construir sistemas capaces de percibir su entorno, razonar sobre la información percibida, aprender de la experiencia, adaptarse a nuevos contextos y tomar decisiones para alcanzar un objetivo específico. El término fue acuñado por John McCarthy en la conferencia de Dartmouth de 1956, considerada el evento fundacional de la IA como campo de estudio.
+            La <strong>Inteligencia Artificial (IA)</strong> es un campo interdisciplinario de la informática centrado en la creación de sistemas que puedan realizar tareas que, tradicionalmente, han requerido inteligencia humana. El término fue acuñado por John McCarthy en la conferencia de Dartmouth de 1956. El objetivo fundamental no es simplemente replicar la cognición humana, sino construir <strong>agentes racionales</strong>: sistemas capaces de percibir su entorno, razonar sobre la información percibida, aprender de la experiencia, adaptarse a nuevos contextos y tomar decisiones óptimas para alcanzar un objetivo específico. Los enfoques de la IA varían desde aquellos que buscan "pensar humanamente" (simulando la cognición) hasta aquellos que buscan "actuar racionalmente" (logrando el mejor resultado posible).
         </p>
 
-        <h2>1. Los Pilares de la IA: Razonamiento y Aprendizaje</h2>
+        <h2 id="pilares">1. Los Pilares de la IA: Razonamiento y Aprendizaje</h2>
         <p>
-            Históricamente, la IA se ha dividido en dos enfoques principales: el simbolismo y el conexionismo. El enfoque <strong>simbólico (o IA "clásica")</strong> se basa en la idea de que la inteligencia puede lograrse mediante la manipulación de símbolos y reglas lógicas, similar al razonamiento deductivo humano. Por otro lado, el <strong>conexionismo</strong>, que es la base de la IA moderna, se inspira en la estructura del cerebro humano y utiliza redes de nodos interconectados (redes neuronales) para "aprender" patrones a partir de grandes cantidades de datos.
+            Históricamente, la IA se ha dividido en dos enfoques principales: el simbolismo y el conexionismo. El enfoque <strong>simbólico</strong>, también conocido como "IA Clásica" o "GOFAI" (Good Old-Fashioned AI), se basa en la idea de que la inteligencia puede lograrse mediante la manipulación de símbolos y reglas lógicas, similar al razonamiento deductivo humano. Por otro lado, el <strong>conexionismo</strong>, que es la base de la IA moderna, se inspira en la estructura del cerebro humano y utiliza redes de nodos interconectados (redes neuronales) para "aprender" patrones a partir de grandes cantidades de datos, un enfoque que ha demostrado ser mucho más eficaz para tareas complejas del mundo real.
         </p>
 
-        <h2>2. Clasificación de la Inteligencia Artificial</h2>
+        <h2 id="clasificacion">2. Clasificación de la Inteligencia Artificial</h2>
         <p>
             La IA se clasifica comúnmente según su capacidad y funcionalidad, distinguiendo entre lo que existe hoy y lo que permanece en el ámbito teórico.
         </p>
 
-        <h3>2.1. IA Débil (Artificial Narrow Intelligence - ANI)</h3>
+        <h3 id="ani">2.1. IA Débil (Artificial Narrow Intelligence - ANI)</h3>
         <p>
-            También conocida como IA Estrecha, esta es la única forma de IA que hemos creado con éxito hasta la fecha. La ANI está diseñada y entrenada para realizar una tarea específica y opera dentro de un rango limitado de funciones. Aunque puede superar a los humanos en esa tarea concreta (como jugar al ajedrez o reconocer imágenes), no posee conciencia, autoconciencia ni comprensión real del contexto fuera de su programación. Ejemplos claros incluyen los asistentes de voz, los sistemas de recomendación de plataformas de streaming y el software de reconocimiento facial.
+            También conocida como IA Estrecha, esta es la única forma de IA que hemos creado con éxito hasta la fecha. La ANI está diseñada y entrenada para realizar una <strong>tarea específica</strong> y opera dentro de un rango limitado de funciones. Aunque puede superar a los humanos en esa tarea concreta (como jugar al ajedrez, diagnosticar imágenes médicas o recomendar contenido), no posee conciencia, autoconciencia ni comprensión real del contexto fuera de su programación.
         </p>
         
-        <h3>2.2. IA Fuerte (Artificial General Intelligence - AGI)</h3>
+        <h3 id="agi">2.2. IA Fuerte (Artificial General Intelligence - AGI)</h3>
         <p>
-            La AGI, o IA General, es el tipo de inteligencia artificial que igualaría la capacidad cognitiva humana. Una AGI tendría la habilidad de entender, aprender, adaptarse y aplicar su inteligencia para resolver cualquier problema en una amplia variedad de dominios, tal como lo haría un ser humano. Sería consciente de sí misma y capaz de pensamiento abstracto y creativo. A día de hoy, la AGI sigue siendo un concepto puramente teórico y uno de los objetivos más ambiciosos y complejos de la investigación científica.
+            La AGI, o IA General, es el tipo de inteligencia artificial hipotética que igualaría la <strong>capacidad cognitiva humana</strong>. Una AGI tendría la habilidad de entender, aprender, adaptarse y aplicar su inteligencia para resolver cualquier problema en una amplia variedad de dominios, tal como lo haría un ser humano. Sería capaz de pensamiento abstracto, razonamiento intercontextual y creatividad. A día de hoy, la AGI sigue siendo un concepto puramente teórico.
         </p>
 
-        <h2>3. Ramas Fundamentales de la IA Moderna</h2>
+        <h3 id="asi">2.3. Superinteligencia Artificial (ASI)</h3>
         <p>
-            La IA contemporánea se sustenta principalmente en el aprendizaje automático y sus subcampos, que han permitido los avances más significativos de la última década.
+            La Superinteligencia es un escalón teórico más allá de la AGI. Se define como un intelecto que superaría con creces el rendimiento cognitivo de los humanos más brillantes en prácticamente todos los dominios de interés, incluyendo la creatividad científica, la sabiduría general y las habilidades sociales. El desarrollo de la ASI plantea profundas cuestiones éticas y de seguridad, siendo un tema central en los debates sobre el futuro a largo plazo de la IA.
         </p>
-        
-        <h3>3.1. Aprendizaje Automático (Machine Learning - ML)</h3>
-        <p>
-            El Machine Learning es la rama de la IA que dota a las computadoras de la capacidad de aprender de los datos sin ser programadas explícitamente para cada tarea. En lugar de seguir un conjunto de reglas estáticas, el algoritmo de ML identifica patrones en los datos de entrenamiento y construye un modelo matemático para hacer predicciones o tomar decisiones. Se divide en tres categorías principales:
-        </p>
-        <ul>
-            <li><strong>Aprendizaje Supervisado:</strong> El modelo se entrena con un conjunto de datos "etiquetados", donde cada dato de entrada tiene una salida correcta conocida. El objetivo es aprender a mapear entradas a salidas. (Ej. detección de spam en correos).</li>
-            <li><strong>Aprendizaje No Supervisado:</strong> El modelo trabaja con datos "no etiquetados" e intenta encontrar estructuras o patrones ocultos por sí mismo. (Ej. segmentación de clientes en grupos).</li>
-            <li><strong>Aprendizaje por Refuerzo:</strong> El modelo (o "agente") aprende interactuando con un entorno. Recibe "recompensas" por acciones correctas y "castigos" por las incorrectas, aprendiendo por prueba y error. (Ej. entrenamiento de IA para juegos).</li>
-        </ul>
 
-        <h3>3.2. Aprendizaje Profundo (Deep Learning)</h3>
+        <h2 id="ramas">3. Ramas Fundamentales de la IA Moderna</h2>
         <p>
-            El Deep Learning es un subcampo avanzado del Machine Learning que utiliza <strong>Redes Neuronales Artificiales (RNA)</strong> con múltiples capas (de ahí el término "profundo"). Estas redes están inspiradas vagamente en la arquitectura del cerebro humano. Cada capa procesa la información de la capa anterior, permitiendo al modelo aprender representaciones de datos cada vez más complejas y abstractas. El Deep Learning es la tecnología detrás de los avances más notables en el Procesamiento del Lenguaje Natural (PLN) y la Visión por Computadora.
+            La IA contemporánea se sustenta en varias subdisciplinas clave que han permitido los avances más significativos de la última década.
         </p>
         
+        <h3 id="ml">3.1. Aprendizaje Automático (Machine Learning - ML)</h3>
+        <p>
+            El Machine Learning es la rama de la IA que dota a las computadoras de la capacidad de aprender de los datos sin ser programadas explícitamente. En lugar de seguir reglas estáticas, el algoritmo de ML identifica patrones en los datos de entrenamiento y construye un modelo matemático para hacer predicciones o tomar decisiones. Sus categorías principales son el aprendizaje supervisado, no supervisado y por refuerzo.
+        </p>
+
+        <h3 id="dl">3.2. Aprendizaje Profundo (Deep Learning)</h3>
+        <p>
+            El Deep Learning es un subcampo avanzado del ML que utiliza <strong>Redes Neuronales Artificiales (RNA)</strong> con múltiples capas (de ahí el término "profundo"). Estas redes están inspiradas en la arquitectura del cerebro humano y son capaces de aprender representaciones de datos cada vez más complejas y abstractas. Es la tecnología detrás de los sistemas de traducción automática, los vehículos autónomos y los modelos de lenguaje a gran escala.
+        </p>
+
+        <h3 id="nlp">3.3. Procesamiento del Lenguaje Natural (PLN)</h3>
+        <p>
+            El PLN (o NLP, por sus siglas en inglés) es el campo de la IA que se enfoca en la interacción entre las computadoras y el lenguaje humano. El objetivo es permitir que las máquinas lean, comprendan, interpreten y generen lenguaje humano de manera útil. Las aplicaciones incluyen los asistentes de voz (Siri, Alexa), los chatbots, la traducción automática y el análisis de sentimientos en redes sociales.
+        </p>
+
+        <h3 id="cv">3.4. Visión por Computadora (Computer Vision)</h3>
+        <p>
+            La Visión por Computadora es la rama de la IA que permite a las máquinas "ver" e interpretar el mundo visual. Utilizando principalmente modelos de Deep Learning, los sistemas de CV pueden identificar y localizar objetos, reconocer rostros, analizar escenas y extraer información de imágenes y videos. Es fundamental para el diagnóstico médico por imagen, los coches autónomos y los sistemas de seguridad.
+        </p>
+
+
+        <h2 id="fuentes">4. Fuentes y Bibliografía</h2>
+        <div class="fuentes">
+            <ul>
+                <li>Russell, S., & Norvig, P. (2020). <em>Artificial Intelligence: A Modern Approach</em> (4th ed.). Pearson.</li>
+                <li>Goodfellow, I., Bengio, Y., & Courville, A. (2016). <em>Deep Learning</em>. MIT Press.</li>
+                <li>
+                    <a href="https://es.wikipedia.org/wiki/Inteligencia_artificial" target="_blank">
+                        Wikipedia: Inteligencia Artificial
+                    </a> (Consulta: 17 de octubre de 2025)
+                </li>
+            </ul>
+        </div>
         <div class="footer">
-            
+            <p><a href="#top">Volver al inicio</a></p>
+           
+        </div>
     </div>
 
 </body>
